@@ -7,8 +7,8 @@ window.SITE_CONFIG = {
   content: {
     en: {
       meta: {
-        title: "Yan Zuo Wu — Game Designer & Creative Developer",
-        description: "Yan Zuo Wu is a game designer, creative developer, and interactive experience designer working across game systems, Unreal Engine, player behavior, narrative, and interactive worlds."
+        title: "吴彦佐 | Yan Zuo Wu",
+        description: "吴彦佐（Yan Zuo Wu / Jack Wu）的个人网站，记录游戏设计、创意开发、交互体验、项目实践与研究方向。"
       },
       accessibility: { skip: "Skip to content", openMenu: "Open menu", closeMenu: "Close menu", closeCase: "Close case study", language: "Language" },
       nav: { about: "About", work: "Work", experience: "Experience", practice: "Practice", research: "Research", contact: "Contact" },
@@ -135,7 +135,7 @@ window.SITE_CONFIG = {
       footer: { name: "YAN ZUO WU", role: "Game Designer / Creative Developer", location: "", copyright: "© 2026 Yan Zuo Wu" }
     },
     zh: {
-      meta: { title: "吴彦佐 — 游戏设计师与创意开发者", description: "吴彦佐是一名游戏设计师、创意开发者与交互体验设计师，关注游戏系统、Unreal Engine、玩家行为、叙事与交互世界。" },
+      meta: { title: "吴彦佐 | Yan Zuo Wu", description: "吴彦佐（Yan Zuo Wu / Jack Wu）的个人网站，记录游戏设计、创意开发、交互体验、项目实践与研究方向。" },
       accessibility: { skip: "跳至主要内容", openMenu: "打开菜单", closeMenu: "关闭菜单", closeCase: "关闭项目详情", language: "语言" },
       nav: { about: "关于", work: "作品", experience: "经历", practice: "实践", research: "研究", contact: "联系" },
       common: { viewCase: "查看项目详情", viewProject: "查看项目", selectedWork: "精选环境作品", scroll: "探索作品", overview: "项目概述", role: "方向", tools: "工具", process: "过程", learning: "成果与思考", selectedImages: "精选视觉", current: "当前项目" },

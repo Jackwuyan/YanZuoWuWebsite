@@ -32,7 +32,7 @@
       <div class="hero-layout">
         <div class="hero-identity">
           <p class="hero-kicker reveal">${copy.hero.roles}</p>
-          <h1 id="hero-title" class="reveal">${copy.hero.name}</h1>
+          <h1 id="hero-title" class="reveal">${copy.hero.name}<span class="sr-only">${language === "zh" ? " — Yan Zuo Wu / Jack Wu" : " — 吴彦佐 / Jack Wu"}</span></h1>
           <p class="hero-statement reveal">${copy.hero.statement}</p>
           <a class="hero-scroll cta-button" href="#about"><span>${copy.common.scroll}</span><span aria-hidden="true">↓</span></a>
         </div>
